@@ -30,7 +30,7 @@ Scheme files are used to define the format of these license server challenges/li
 
 See [How to add custom license scheme yourself]() for more information.
 
-# Why Big brother can revoke particular CDM, or some websites can block emulator's CDM?
+# How Big brothers revoke particular CDM, or some websites block emulator's CDM?
 
 The challenge generated in step 3 includes a unique identifier and hardware information.
 
