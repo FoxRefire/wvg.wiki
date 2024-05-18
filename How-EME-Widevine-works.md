@@ -28,7 +28,7 @@ However, some license servers often require and return the challenge/license in 
 
 Scheme files are used to define the format of these license server challenges/licenses.
 
-See [How to add custom license scheme yourself]() for more information.
+See [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself) for more information.
 
 # How Big brothers revoke particular CDM, or some websites block emulator's CDM?
 
