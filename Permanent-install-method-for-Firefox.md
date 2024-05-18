@@ -14,7 +14,7 @@ https://addons.mozilla.org/en-US/developers/
 
   4. Select No and continue
 
-## 3. Download extension
+### 3. Download extension
   1. A few minutes after you upload extension, you will got email that your extension has been approved
   2. After extension approved, navigate to Edit Product Page-->Manage Status & Versions-->Version xxx
   3. Now, you can download signed extension for permanent use
