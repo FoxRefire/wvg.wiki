@@ -15,3 +15,7 @@
 The process of acquiring a key actually requires not only the URL of the license server, but also the headers of the request, as in WKS-Keys and others.
 
 However, in this background script of this extension, those information are recorded together with the URL and stored in an object so that extension can be passed to the back-end Pywidevine via Pyodide to obtain the key without the user having to enter the information themself.
+
+# Why this extension can run pywidevine inside web browser?
+
+This extension uses a technology called Webassembly/Pyodide to allow Python scripts to run securely in a web browser sandbox.
