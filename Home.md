@@ -4,7 +4,7 @@
   * [Install for Firefox](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-extension-for-firefoxlibrewolfwaterfox)
   * [Install for Chrome](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-extension-for-chromechromiumbravevivaldiedge)
   * [Install for Kiwi Browser(Android)](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-for-kiwi-browserandroid)
-* Permanent install method for Firefox
+* [Permanent install method for Firefox](https://github.com/FoxRefire/wvg/wiki/Permanent-install-method-for-Firefox)
 * How EME/Widevine works
 * How to add custom license scheme yourself
 * Config files
