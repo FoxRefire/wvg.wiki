@@ -50,6 +50,6 @@
 
 * ### License server requires One time token
 
-  Edit `selectRules.conf`
+  Edit `blockRules.conf`
 
   See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files#license-block-rules) for more informations
