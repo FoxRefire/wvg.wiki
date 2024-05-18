@@ -18,6 +18,14 @@ In many cases, when sending and receiving the challenge and license in steps 3~4
 
 However, some license servers often require and return the challenge/license in encoded form.
 
+![CommonWV](https://github.com/FoxRefire/wvg/assets/155989196/b8f9d7bb-bea4-417b-ac6b-1317a1c098aa)
+
+**CommonWV response that uses RAW format**
+
+![DRMToday](https://github.com/FoxRefire/wvg/assets/155989196/db2f10d3-be0d-467a-8216-f2392190414d)
+
+**DRMToday response that uses JSON+base64 encoded format**
+
 Scheme files are used to define the format of these license server challenges/licenses.
 
 See [How to add custom license scheme yourself]() for more information.
