@@ -26,6 +26,8 @@ Edit popup.html to allow the added scheme file to run.
 
 Edit the Config files as needed.
 
+See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files) for more informations
+
 # References of scheme file
 
 *licUrl*: License URL as String
