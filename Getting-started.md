@@ -28,6 +28,8 @@ Place the Android L3 CDM files into root directory of the extension
 
 # Install extension for Firefox/Librewolf/Waterfox
 
+_**Looking for permanent way? [here](https://github.com/FoxRefire/wvg/wiki/Permanent-install-method-for-Firefox)**_
+
 **1. Navigate to `about:debugging#/runtime/this-firefox`**
 
 **2. Click Load Temporary Add-on...**
