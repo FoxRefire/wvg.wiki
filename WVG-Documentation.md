@@ -1,5 +1,3 @@
-# WVG Documentation
-
 ## **Table of Contents**
 * Getting started
 * Permanent install method for Firefox
