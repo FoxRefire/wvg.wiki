@@ -4,7 +4,7 @@ This diagram has been simplified to make it easier for the noobs to understand a
 
 ![emeHowItWorks drawio](https://github.com/FoxRefire/wvg/assets/155989196/3ce5e669-abb5-4016-8743-a1337ba12781)
 
-# How can CDM generate keys from license?
+# How CDM generate keys from license?
 
 At step 3 of the diagram, CDM sends a challenge containing its own public key to the license server.
 
