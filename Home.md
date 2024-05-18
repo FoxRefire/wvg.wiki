@@ -10,7 +10,7 @@
   * [How CDM generate keys](https://github.com/FoxRefire/wvg/wiki/How-EME-Widevine-works#how-cdm-generate-keys-from-license)
   * [License wrapping](https://github.com/FoxRefire/wvg/wiki/How-EME-Widevine-works#what-is-license-wrapping)
   * [How Big brothers revoke particular CDM](https://github.com/FoxRefire/wvg/wiki/How-EME-Widevine-works#how-big-brothers-revoke-particular-cdm-or-some-websites-block-emulators-cdm)
-* How to add custom license scheme yourself
+* [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
 * Config files
 * How to bug report
 * How to request custom license scheme
