@@ -1,4 +1,4 @@
-# Before sending scheme request
+# Before sending addition request
 
 * Be sure to use a Chromium-based browser to dump HAR basically. Otherwise I may not be able to read the HAR file properly.
 
