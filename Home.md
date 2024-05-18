@@ -12,7 +12,7 @@
   * [How Big brothers revoke particular CDM](https://github.com/FoxRefire/wvg/wiki/How-EME-Widevine-works#how-big-brothers-revoke-particular-cdm-or-some-websites-block-emulators-cdm)
 * [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
 * [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files)
-* How to bug report
+* [How to bug report](https://github.com/FoxRefire/wvg/wiki/How-to-bug-report)
 * How to request custom license scheme
 * Contribution
 * Troubleshooting
