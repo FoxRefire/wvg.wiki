@@ -1,5 +1,5 @@
 ## **Table of Contents**
-* [Getting started](https://github.com/FoxRefire/wvg/wiki/WVG-Documentation)
+* [Getting started](https://github.com/FoxRefire/wvg/wiki/Getting-started)
   * [Pre-setup](https://github.com/FoxRefire/wvg/wiki/Getting-started#pre-setup)
   * [Install for Firefox](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-extension-for-firefoxlibrewolfwaterfox)
   * [Install for Chrome](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-extension-for-chromechromiumbravevivaldiedge)
