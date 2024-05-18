@@ -26,10 +26,34 @@ Place the Android L3 CDM files into root directory of the extension
 ![Screenshot_20240518_105700-2](https://github.com/FoxRefire/wvg/assets/155989196/dc39b22d-d36d-47c4-b2de-ec8f1087c8c4)
 
 
-# Install extension for Firefox
+# Install extension for Firefox/Librewolf/Waterfox
 
 **1. Navigate to `about:debugging#/runtime/this-firefox`**
-**2. Click Load Temporary Add-on... and select `manifest.json` at the extension directory**
+
+**2. Click Load Temporary Add-on...**
+
+**3. Select `manifest.json` at the extension directory**
 
 ![Screenshot_20240518_110734-1](https://github.com/FoxRefire/wvg/assets/155989196/36ff0d02-0f0a-43f7-ac57-24f48a1aab99)
 
+![Screenshot_20240518_111519](https://github.com/FoxRefire/wvg/assets/155989196/60d5c0e1-5bac-472b-a40a-2e186c3b2689)
+
+# Install extension for Chrome/Chromium/Brave/Vivaldi/Edge
+
+**1. Navigate to `chrome://extensions/`**
+
+**2. Enable developer mode and click load unpacked**
+
+**3. Select extension directory**
+
+![Screenshot_20240518_112413](https://github.com/FoxRefire/wvg/assets/155989196/c682c784-f875-43ae-850d-c86e3e32df96)
+
+![Screenshot_20240518_112616](https://github.com/FoxRefire/wvg/assets/155989196/f877fd1a-ba5d-4c9f-a3c4-119db2896333)
+
+# Install for Kiwi Browser(Android)
+
+**1. Install Kiwi Browser from [Google Play](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser)**
+
+**2. Navigate to ︙ --> Extensions --> +(from .zip/.crx/.user.js)**
+
+**3. Select extension ZIP file from SAF**
