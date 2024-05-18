@@ -13,6 +13,7 @@
 * [How this extension works](https://github.com/FoxRefire/wvg/wiki/How-this-extension-works)
   * [Overview](https://github.com/FoxRefire/wvg/wiki/How-this-extension-works#overview)
   * [Why this extension work without input headers/body?](https://github.com/FoxRefire/wvg/wiki/How-this-extension-works#why-this-extension-work-without-input-headersbody)
+  * [Why this extension can run Python inside web browser?](https://github.com/FoxRefire/wvg/wiki/How-this-extension-works#why-this-extension-can-run-python-inside-web-browser)
 * [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
 * [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files)
 * [How to bug report](https://github.com/FoxRefire/wvg/wiki/How-to-bug-report)
