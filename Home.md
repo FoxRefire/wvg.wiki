@@ -14,7 +14,7 @@
 * [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files)
 * [How to bug report](https://github.com/FoxRefire/wvg/wiki/How-to-bug-report)
 * [How to request custom license scheme](https://github.com/FoxRefire/wvg/wiki/How-to-request-custom-license-scheme)
-* Contribution
+* [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution)
 * Troubleshooting
 * Disclaimer
 
