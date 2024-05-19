@@ -67,3 +67,8 @@ _**Looking for permanent way? [here](https://github.com/FoxRefire/wvg/wiki/Perma
 **2. Navigate to ︙ --> Extensions --> +(from .zip/.crx/.user.js)**
 
 **3. Select extension ZIP file from SAF**
+
+![1000001646](https://github.com/FoxRefire/wvg/assets/155989196/901134f8-8d14-4d6f-a3fb-08fced823e54)
+![1000001648](https://github.com/FoxRefire/wvg/assets/155989196/f53d6e26-a210-4c69-9bdc-55fc9364b22a)
+![1000001649](https://github.com/FoxRefire/wvg/assets/155989196/8a066d8f-e492-4524-9630-46f6026ac57a)
+
