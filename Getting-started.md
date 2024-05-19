@@ -68,7 +68,8 @@ _**Looking for permanent way? [here](https://github.com/FoxRefire/wvg/wiki/Perma
 
 **3. Select extension ZIP file from SAF**
 
-![1000001646](https://github.com/FoxRefire/wvg/assets/155989196/901134f8-8d14-4d6f-a3fb-08fced823e54)
-![1000001648](https://github.com/FoxRefire/wvg/assets/155989196/f53d6e26-a210-4c69-9bdc-55fc9364b22a)
-![1000001649](https://github.com/FoxRefire/wvg/assets/155989196/8a066d8f-e492-4524-9630-46f6026ac57a)
+![1000001646](https://github.com/FoxRefire/wvg/assets/155989196/3e2e33c9-4a1f-4c70-af63-17017ded45cd)
+![1000001648](https://github.com/FoxRefire/wvg/assets/155989196/760153f3-2346-41f4-8a38-eab6278bc6b4)
+![1000001649](https://github.com/FoxRefire/wvg/assets/155989196/e7de970d-ea1d-480b-b149-efb5ec332a6e)
+
 
