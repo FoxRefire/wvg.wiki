@@ -1,12 +1,14 @@
 # Before sending addition request
 
-* Be sure to use a Chromium-based browser to dump HAR basically. Otherwise I may not be able to read the HAR file properly.
+* Be sure to **use a Chromium-based browser** to dump HAR basically. Otherwise I may not be able to read the HAR file properly.
 
 * Requests are not guaranteed to be added. I will decide whether or not to add a scheme based on the information I receive, based on technical ease and my mood.
 
 * Forms must be filled out properly. I may reply to you to ask for confirmation of its operation. I do not want to go through the trouble of finding a VPN and registering an account to check the operation on my end.
 
 * This does not apply if I have given you separate instructions.
+
+* If you can write code, please see [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself).
 
 # Guide
 
