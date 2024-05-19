@@ -9,7 +9,7 @@
 
 2. Open Magisk/KernelSU app and install these modules
 
-![1000001658](https://github.com/FoxRefire/wvg/assets/155989196/b168ed08-55d5-497b-ba34-3033ceee0ebd)
+    ![1000001658](https://github.com/FoxRefire/wvg/assets/155989196/b168ed08-55d5-497b-ba34-3033ceee0ebd)
 
 3. Reboot your device
 
