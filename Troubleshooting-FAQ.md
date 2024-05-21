@@ -28,7 +28,7 @@
 
 * ### How to get Android L3 CDM?
 
-  Use your brain and Google
+  See [How to dump CDM key pair](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair)
 
 * ### How can I decrypt content using key obtained from this extension
 
