@@ -7,7 +7,7 @@
 * [Permanent install method for Firefox](https://github.com/FoxRefire/wvg/wiki/Permanent-install-method-for-Firefox)
 * [How to dump CDM key pair](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair)
   * [From physical device](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair-from-physical-device)
-  * [From AVD]()
+  * [From AVD](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair-from-AVD)
   * [Differences between AVD and physical CDM](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair#differences-between-avd-and-physical-cdm)
 * [How EME/Widevine works](https://github.com/FoxRefire/wvg/wiki/How-EME-Widevine-works)
   * [Diagram of overview](https://github.com/FoxRefire/wvg/wiki/How-EME-Widevine-works#diagram-of-overview)
