@@ -2,6 +2,8 @@
 
   This error occurs due to you are stupid
 
+  See [Pre-setup](https://github.com/FoxRefire/wvg/wiki/Getting-started#pre-setup) and [How to dump CDM key pair](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair) for more informations.
+
 * ### I got `sch3m3n0t6upp0rt:y0ucanr3qu3st0rsu6mit`
 
   This error is basically due to the fact that the extension does not support the license scheme of the license server.
