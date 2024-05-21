@@ -6,14 +6,17 @@
 
     *Do not select Google play*
 
-![Screenshot_20240521_050024](https://github.com/FoxRefire/wvg/assets/155989196/5470412a-1088-4bda-bf15-20779bccf7c3)
+    ![Screenshot_20240521_050024](https://github.com/FoxRefire/wvg/assets/155989196/5470412a-1088-4bda-bf15-20779bccf7c3)
 
-![Screenshot_20240521_050043](https://github.com/FoxRefire/wvg/assets/155989196/ce77bb4c-c157-4649-8cdc-cd26c6bfcb89)
+    ![Screenshot_20240521_050043](https://github.com/FoxRefire/wvg/assets/155989196/ce77bb4c-c157-4649-8cdc-cd26c6bfcb89)
 
-![Screenshot_20240521_061941](https://github.com/FoxRefire/wvg/assets/155989196/06e0caa1-6ccf-4139-bdaf-6db342b2617f)
+    ![Screenshot_20240521_061941](https://github.com/FoxRefire/wvg/assets/155989196/06e0caa1-6ccf-4139-bdaf-6db342b2617f)
 
-![Screenshot_20240521_064649](https://github.com/FoxRefire/wvg/assets/155989196/ed6f695b-bd4f-4484-a4b0-03bc24f8bc3f)
+    ![Screenshot_20240521_064649](https://github.com/FoxRefire/wvg/assets/155989196/ed6f695b-bd4f-4484-a4b0-03bc24f8bc3f)
 
+    ![Screenshot_20240521_064739](https://github.com/FoxRefire/wvg/assets/155989196/c5b17608-fd50-4805-af31-49b2284a08ee)
+
+    ![Screenshot_20240521_133537](https://github.com/FoxRefire/wvg/assets/155989196/c0f83eff-7ce1-4d0e-b083-761767afd31d)
 
 2. Download latest frida server
 
