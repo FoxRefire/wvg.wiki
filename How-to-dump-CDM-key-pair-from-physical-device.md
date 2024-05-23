@@ -18,14 +18,10 @@
 
 5. Run this command on your terminal
     ```
-    python keydive.py
+    python keydive.py -aw
     ```
     ![Screenshot_20240520_025042](https://github.com/FoxRefire/wvg/assets/155989196/ac4df055-42bd-485f-b07d-248eb0d56bf1)
 
-6. Play any Widevine-protected video on your phone
-    * [Bitmovin Demo](https://bitmovin.com/demos/drm)
-    * [Dash.js Demo](https://reference.dashif.org/dash.js/latest/samples/drm/widevine.html)
-
-7. At device/xxxxxx/private_keys/xxxxxx/xxxxxxx directory, you will find dumped CDM key pair.
+6. At device/xxxxxx/private_keys/xxxxxx/xxxxxxx directory, you will find dumped CDM key pair.
 
     ![Screenshot_20240520_025715](https://github.com/FoxRefire/wvg/assets/155989196/fd635de4-4984-4e52-a374-ef3f87fb3425)
