@@ -50,16 +50,11 @@
     adb push frida-server /data/local/tmp
     adb shell "chmod +x /data/local/tmp/frida-server"
     adb shell "/data/local/tmp/frida-server -D &"
-    python keydive.py
+    python keydive.py -aw
     ```
 
     ![Screenshot_20240521_130858](https://github.com/FoxRefire/wvg/assets/155989196/af66c7b5-9b79-478d-ac23-f7a260426ae6)
 
-8. Play any Widevine-protected video on AVD
-    * [Bitmovin Demo](https://bitmovin.com/demos/drm)
-    * [Dash.js Demo](https://reference.dashif.org/dash.js/latest/samples/drm/widevine.html)
-
-   *) It does not matter even if Chrome is black outed at this time. CDM will be dumped when either URL is typed in the URL bar.
-9. At device/xxxxxx/private_keys/xxxxxx/xxxxxxx directory, you will find dumped CDM key pair.
+8. At device/xxxxxx/private_keys/xxxxxx/xxxxxxx directory, you will find dumped CDM key pair.
 
     ![Screenshot_20240521_132047](https://github.com/FoxRefire/wvg/assets/155989196/240ed2bd-4f13-4147-91b5-66c3ccca2b0e)
