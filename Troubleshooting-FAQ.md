@@ -41,8 +41,6 @@
 * ### VdoCipher and Amazon not working
 
   Use CDM dumped from physical device.
-  
-  And for Amazon, make sure set Useragent to `Linux/Firefox`
 
 * ### I want the license URL to be automatically selected
 
