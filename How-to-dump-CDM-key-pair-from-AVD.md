@@ -2,9 +2,11 @@
 * PC with Android Studio + Android SDK + Python 3 installed
 
 # Guide
-1. Create Android 13.0(Google APIs) AVD
+1. Create Android 13.0(*Google APIs*) AVD
 
-    *Do not select Google play*
+    *Do not select Google play, Do not select AOSP*
+
+    *Select Google APIs!*
 
     ![Screenshot_20240521_050024](https://github.com/FoxRefire/wvg/assets/155989196/5470412a-1088-4bda-bf15-20779bccf7c3)
 
