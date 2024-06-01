@@ -1,6 +1,6 @@
 ## **Table of Contents**
 * [Getting started](https://github.com/FoxRefire/wvg/wiki/Getting-started)
-  * [Pre-setup](https://github.com/FoxRefire/wvg/wiki/Getting-started#pre-setup)
+  * [Pre-setup](https://github.com/FoxRefire/wvg/wiki/Getting-started#pre-setup) <==THIS IS IMPORTANT
   * [Install for Firefox](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-extension-for-firefoxlibrewolfwaterfox) ([Permanent method](https://github.com/FoxRefire/wvg/wiki/Permanent-install-method-for-Firefox))
   * [Install for Chrome](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-extension-for-chromechromiumbravevivaldiedge)
   * [Install for Kiwi Browser(Android)](https://github.com/FoxRefire/wvg/wiki/Getting-started#install-for-kiwi-browserandroid)
