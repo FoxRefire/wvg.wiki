@@ -31,6 +31,8 @@
     * `device_client_id_blob` + `device_private_key`
 
     * `client_id.bin` + `private_key.pem`
+    
+    * `remote.json` ([How to use Remote CDM](https://github.com/FoxRefire/wvg/wiki/Using-with-Remote-CDM))
 
   ![Screenshot_20240518_105700-2](https://github.com/FoxRefire/wvg/assets/155989196/dc39b22d-d36d-47c4-b2de-ec8f1087c8c4)
 
