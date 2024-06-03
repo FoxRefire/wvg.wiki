@@ -62,3 +62,9 @@ Also, Use of unofficial versions of extensions within the CDRM-Project website i
        "device_name":"FILENAME"
    }
    ```
+
+# Check lists
+
+- [x] Replaced FILENAME, APIKEY, FILENAME, SYSTEMID, and YOURSERVER:PORT in the `serve.yml` and `remote.json`
+- [x] Checked to see if quoting was required for the replaced location (WRITE QUOTE where quotes are originally present, BUT NOT elsewhere)
+- [x] FILENAME must not include the file extension
