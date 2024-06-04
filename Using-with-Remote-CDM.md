@@ -3,7 +3,7 @@ If you are a normal user, just place the remote.json provided by the server oper
 
 Use this `remote.json` if you want to using this extension with remote cdm hosted by CDRM-Project.
 
-Also, Use of unofficial versions of extensions within the CDRM-Project website is not recommended.
+Also, use of unofficial versions of extensions within the CDRM-Project website is **not** recommended.
 
 [remote.json](https://github.com/user-attachments/files/15540671/remote.json)
 
