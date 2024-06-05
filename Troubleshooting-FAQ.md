@@ -56,9 +56,7 @@
 
 * ### Is it safe to use a remote CDM operated by a third party?
 
-  Yes! Remote CDM only handles CDM processes such as challenge, key generation, etc.
-
-  Requests to the license server are made from the client side.
+  Yes! Remote CDM only handles CDM processes such as challenge, key generation, etc. Requests to the license server are made from the client side.
 
   Therefore, there is no concern that server operator illegally obtain sensitive information by MITM attack.
 
