@@ -57,8 +57,12 @@
 * ### Is it safe to use a remote CDM operated by a third party?
 
   Yes! Remote CDM only handles CDM processes such as challenge, key generation, etc.
+
   Requests to the license server are made from the client side.
+
   Therefore, there is no concern that server operator illegally obtain sensitive information by MITM attack.
+
+  However, the server operator can obtain the user's IP address, Useragent, and other metadata.
 
 * ### I am using an old script that is incompatible with Pywidevine. Does this extension cause dependency conflicts?
 
