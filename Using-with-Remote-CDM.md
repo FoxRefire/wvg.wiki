@@ -7,6 +7,8 @@ Also, use of unofficial versions of extensions within the CDRM-Project website i
 
 [remote.json](https://github.com/user-attachments/files/15540671/remote.json)
 
+See also: [FAQ - Is it safe to use a remote CDM operated by a third party?](https://github.com/FoxRefire/wvg/wiki/Troubleshooting-FAQ#is-it-safe-to-use-a-remote-cdm-operated-by-a-third-party)
+
 
 # Requirements
 * Working WVD
