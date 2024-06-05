@@ -60,7 +60,7 @@
 
   Therefore, there is no concern that server operator illegally obtain sensitive information by MITM attack.
 
-  However, the server operator can obtain the user's IP address, Useragent, and other metadata.
+  However, the server operator can obtain metadata such as the user's IP address, Useragent.
 
 * ### I am using an old script that is incompatible with Pywidevine. Does this extension cause dependency conflicts?
 
