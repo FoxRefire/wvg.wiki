@@ -53,3 +53,13 @@
   Edit `blockRules.conf`
 
   See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files#license-block-rules) for more informations
+
+* ### Is it safe to use a remote CDM operated by a third party?
+
+  Yes! Remote CDM only handles CDM processes such as challenge, key generation, etc.
+  Requests to the license server are made from the client side.
+  Therefore, there is no concern that server operator illegally obtain sensitive information by MITM attack.
+
+* ### I am using an old script that is incompatible with Pywidevine. Does this extension cause dependency conflicts?
+
+  No, this extension will not cause compatibility issues because Pyodide will run Python inside the browser sandbox.
