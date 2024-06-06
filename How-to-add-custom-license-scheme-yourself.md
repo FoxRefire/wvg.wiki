@@ -36,4 +36,4 @@ See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files) for more 
 
 *licBody*: Request payloads of License server as Base64 String
 
-*js.corsFetch()*: Use this method instead of pyfetch if the license server requires that the Origin header be set to the original domain. Otherwise, pyfetch should be used. 
+*corsFetch()*: Use this method instead of pyfetch if the license server requires that the Origin header be set to the original domain. 
