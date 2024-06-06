@@ -32,7 +32,7 @@ See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files) for more 
 
 [*licUrl*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L17): License URL as String
 
-[*licHeaders*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L18): Headers as JSON object
+[*licHeaders*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L18): Headers as JSON string, Automatically converted into JSON object in pre.py
 
 [*licBody*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L19): Request payloads of License server as Base64 String. Use loadBody() API to able to load it in scheme.
 
