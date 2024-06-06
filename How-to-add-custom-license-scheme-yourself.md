@@ -28,6 +28,12 @@ Edit the Config files as needed.
 
 See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files) for more informations
 
+**5\.**
+
+After you've created new license scheme, consider opening PR to improve this project!
+
+See [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution) for more informations
+
 # References of scheme file
 
 [*licUrl*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L17): License URL as String
