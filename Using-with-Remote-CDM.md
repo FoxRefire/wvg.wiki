@@ -3,9 +3,9 @@ If you are a normal user, just place the remote.json provided by the server oper
 
 Use this `remote.json` if you want to using this extension with remote cdm hosted by CDRM-Project.
 
-Also, use of unofficial versions of extensions within the CDRM-Project website is **not** recommended.
-
 [remote.json](https://github.com/user-attachments/files/15540671/remote.json)
+
+Also, use of unofficial versions of extensions within the CDRM-Project website is **NOT** recommended.
 
 See also: [FAQ - Is it safe to use a remote CDM operated by a third party?](https://github.com/FoxRefire/wvg/wiki/Troubleshooting-FAQ#is-it-safe-to-use-a-remote-cdm-operated-by-a-third-party)
 
