@@ -19,3 +19,7 @@ However, in this background script of this extension, those information are reco
 # Why this extension can run Python inside web browser?
 
 This extension uses a technology called Webassembly/Pyodide to allow Python scripts to run securely in a web browser sandbox.
+
+# What is corsFetch() for?
+
+https://forum.videohelp.com/threads/414140-[Release]-Widevine-L3-Guesser-Extension-Works-in-2024-Firefox-Chrome-All-OS/page17#post2738932
