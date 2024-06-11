@@ -52,7 +52,7 @@ See [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution) for more 
    * **RESPONSE:** Returns fetch response as `bytes`, `str` or `dict` depending on the argument (Asynchronous)
 
 
-[*loadBody(loadAs)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L67): Loads Base64 encoded requestBody into scheme
+[*loadBody(loadAs)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L67): Loads requestBody into scheme from `licBody` variable.
   * **PARAMS:**
      * **loadAs:** Specifies the return type in string, accepts `"blob"`, `"str"` or `"json"`.
   *  **RESPONSE:** Returns decoded body as `bytes`, `str` or `dict` depending on the argument
