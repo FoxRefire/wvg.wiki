@@ -36,11 +36,11 @@ See [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution) for more 
 
 # References of scheme file
 
-[*licUrl*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L17): License URL as String
+[*licUrl*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L17): License URL as string that is automatically collected by extension.
 
-[*licHeaders*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L18): Headers as JSON object (It is passed as a string from JS, but is automatically read as a dict in pre.py.)
+[*licHeaders*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L18): Headers as JSON object that is automatically collected by extension. (It is passed as a string from JS, but is automatically read as a dict in pre.py.)
 
-[*licBody*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L19): Request payloads of License server as Base64 String. Use `loadBody()` API to able to load it in scheme.
+[*licBody*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L19): Request payloads of License server as Base64 string that is automatically collected by extension. Use `loadBody()` API  to load it in scheme file.
 
 [*corsFetch(url, method, headers, body, resType)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L47): Use this function for requesting to license server.  Alternatively, if the license server does not care about the Origin header, [pyfetch](https://pyodide.org/en/stable/usage/api/python-api/http.html#pyodide.http.pyfetch) can be used.
    * **PARAMS:**
