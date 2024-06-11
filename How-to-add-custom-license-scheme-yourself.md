@@ -38,14 +38,25 @@ See [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution) for more 
 
 [*licUrl*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L17): License URL as String
 
-[*licHeaders*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L18): Headers as JSON string, you can use it directly in scheme as object as it [automatically converted into JSON object in pre.py](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L90)
+[*licHeaders*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L18): Headers as JSON object (It is passed as a string from JS, but is automatically read as a dict in pre.py.)
 
-[*licBody*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L19): Request payloads of License server as Base64 String. Use loadBody() API to able to load it in scheme.
+[*licBody*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L19): Request payloads of License server as Base64 String. Use `loadBody()` API to able to load it in scheme.
 
-[*corsFetch()*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L47): Use this function for requesting to license server
+[*corsFetch(url, method, headers, body, resType)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L47): Use this function for requesting to license server. 
+   * **PARAMS:**
+      * **url:** Specifies URL to request in string.
+      * **method:** Specifies request method in string, `"POST"` is used in most cases.
+      * **headers:** Specifies headers of request in `dict` or `str`, in most cases, specifying `licHeaders` as is. 
+      * **body:** Specifies requestBody of request in `bytes`, `str`, or `dict`, in most cases, either a `licBody` with a modified payload or a `challenge` is specified as is.
+      * **resType:** Specifies return type in string, accepts "blob", "str" or "json".
+   * **RESPONSE:** Returns fetch response as `bytes`, `str` or `dict` depending on the argument
 
-[*loadBody()*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L67): Loads Base64 encoded requestBody into scheme
 
-[*challenge*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L88): License challenge as bytes
+[*loadBody(loadAs)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L67): Loads Base64 encoded requestBody into scheme
+  * **PARAMS:**
+     * **loadAs:** Specifies the return type in string, accepts `"blob"`, `"str"` or `"json"`.
+  *  **RESPONSE:** Returns decoded body as `bytes`, `str` or `dict` depending on the argument
 
-[*licence*](https://github.com/FoxRefire/wvg/blob/next/python/after.py#L3): Set the acquired license into this variable and it will be automatically parsed by pywidevine.
+[*challenge*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L88): License challenge as bytes, send as is or set it to a modified body.
+
+[*licence*](https://github.com/FoxRefire/wvg/blob/next/python/after.py#L3): Set the final acquired license into this variable and it will be automatically parsed by pywidevine.
