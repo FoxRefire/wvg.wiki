@@ -20,13 +20,3 @@ The extension employs a mechanism that allows easy and non-redundant management 
 
 See [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files) for more informations
 
-## Improve UI
-
-Add CSS to the extension to improve the form design.
-
-I am a programmer, not a designer, so I would prefer something that requires as little CSS changes as possible when the interface is changed.
-
-## Provide extended support for legacy versions
-
-The legacy version is not actively maintained as I am currently focused on developing a new version.
-Please let me know if anyone continues to maintain the legacy version.
