@@ -41,4 +41,4 @@ git clone https://github.com/FoxRefire/wvg.wiki
 ```
 You can save this document locally by executing the above command.
 
-This document is freely available under the GNU Free Documentation License or the CC-BY-SA license.
+This document is freely available under the GNU Free Documentation License 1.3 or the CC-BY-SA 4.0 license.
