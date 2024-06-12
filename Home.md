@@ -34,7 +34,7 @@
 
 * [Videohelp](https://forum.videohelp.com/threads/414140-[Release]-Widevine-L3-Guesser-Extension-Works-in-2024-Firefox-Chrome-All-OS) **Do not ask about paid services here!**
 
-## **Get copy of this documentation on local**
+## **Get copy of this documentation locally**
 
 ```
 git clone https://github.com/FoxRefire/wvg.wiki
