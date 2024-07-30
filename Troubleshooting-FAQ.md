@@ -4,13 +4,13 @@
 
   See [Pre-setup](https://github.com/FoxRefire/wvg/wiki/Getting-started#pre-setup) and [How to dump CDM key pair](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair) for more informations.
 
-* ### I got `sch3m3n0t6upp0rt:y0ucanr3qu3st0rsu6mit`
+* ### I got `sch3m3n0t6upp0rt:y0ucancr3at31ty0u4s31f`
 
   This error is basically due to the fact that the extension does not support the license scheme of the license server.
 
   This document also includes instructions on how to create your own scheme file and how to request one.
 
-  See [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself) and [How to request custom license scheme](https://github.com/FoxRefire/wvg/wiki/How-to-request-custom-license-scheme) for more informations
+  See [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself) for more informations
 
   This error may also occur due to the following reasons:
 
