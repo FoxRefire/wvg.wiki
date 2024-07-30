@@ -22,9 +22,9 @@
 ### 2. Put CDM files
   *Don't know how to get these files? See [How to dump CDM key pair](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair) for more informations.*
 
-  Place the Android L3 CDM files into root directory of the extension
+  Place the Android L3 CDM key pair files into root directory of the extension
 
-  * Supported CDM Types
+  * Supported CDM Key Pair Formats
 
     * `device.wvd`
 
