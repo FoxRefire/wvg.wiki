@@ -1,3 +1,16 @@
+# Announcement
+I am not accepting any more new requests as it takes a lot of effort to make sure it works.
+
+In most cases, it is very easy to create this yourself.
+
+Please consider submitting a pull request once you have created it.
+
+If you don't know how to use Git, you can create an issue and paste in a code snippet.
+
+In either case, you will be credited as a contributor in the commit history.
+
+See also: [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
+
 # Before sending addition request
 
 * Be sure to **use a Chromium-based browser** to dump HAR basically. Otherwise I may not be able to read the HAR file properly.
