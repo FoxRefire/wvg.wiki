@@ -42,7 +42,7 @@ See [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution) for more 
 
 [*licBody*](https://github.com/FoxRefire/wvg/blob/next/popup.js#L19): Request payloads of License server as Base64 string that is automatically collected by extension. Use `loadBody()` API  to load it in scheme file.
 
-[*corsFetch(url, method, headers, body, resType)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L47): Use this function for requesting to license server.  Alternatively, if the license server does not care about the Origin header, [pyfetch](https://pyodide.org/en/stable/usage/api/python-api/http.html#pyodide.http.pyfetch) can be used.
+[*corsFetch(url, method, headers, body, resType)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L47): Use this function for requesting to license server.
    * **PARAMS:**
       * **url:** Specifies URL to request in string.
       * **method:** Specifies request method in string, `"POST"` is used in most cases.
