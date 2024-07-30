@@ -1,7 +1,7 @@
 # Announcement
-I am not accepting any more new requests as it takes a lot of effort to make sure it works.
+**I am not accepting any more new requests as it takes a lot of effort to make sure it works.**
 
-In most cases, it is very easy to create this yourself.
+**In most cases, it is very easy to create this yourself.**
 
 Please consider submitting a pull request once you have created it.
 
