@@ -11,6 +11,18 @@ In either case, you will be credited as a contributor in the commit history.
 
 See also: [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
 
+# Why close new addition request?
+I'm not really interested in individual site support, as long as I'm happy to write interesting code.
+
+The extension does some technically interesting things, such as running Python code in the web browser sandbox with Pyodide and asynchronous message passing between scripts to avoid the CORS problem.
+
+However, this is simply not the case for individual site support, and it wastes a lot of my time to verify that it works on websites where I do not have an account.
+
+And currently it is quite easy to code this for individual sites myself in most cases.
+
+<details>
+<summary>Archived article</summary>
+
 # Before sending addition request
 
 * Be sure to **use a Chromium-based browser** to dump HAR basically. Otherwise I may not be able to read the HAR file properly.
@@ -47,3 +59,5 @@ See also: [How to add custom license scheme yourself](https://github.com/FoxRefi
 5. Fill this form to request scheme addition
 
     https://www.formape.com/f/zjeme
+
+</details>
