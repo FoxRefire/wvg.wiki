@@ -8,7 +8,7 @@
 
   This error is basically due to the fact that the extension does not support the license scheme of the license server.
 
-  This document also includes instructions on how to create your own scheme file and how to request one.
+  This document also includes instructions on how to create your own scheme file yourself
 
   See [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself) for more informations
 
