@@ -12,7 +12,7 @@ In either case, you will be credited as a contributor in the commit history.
 See also: [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
 
 # Why close new addition request?
-I'm not really interested in individual site support, as long as I'm happy to write interesting code.
+I'm not really interested in individual site support, as long as I'm happy to write interesting and non-bullshit code.
 
 The extension does some technically interesting things, such as running Python code in the web browser sandbox with Pyodide and asynchronous message passing between scripts to avoid the CORS problem.
 
