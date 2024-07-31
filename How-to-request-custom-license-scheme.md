@@ -18,8 +18,9 @@ The extension does some technically interesting things, such as running Python c
 
 However, this is simply not the case for individual site support, and it wastes a lot of my time to verify that it works on websites where I do not have an account.
 
-And currently it is quite easy to code this for individual sites myself in most cases.
+And currently it is quite easy to code this for individual sites yourself in most cases.
 
+# Archived Article
 <details>
 <summary>Archived article</summary>
 
