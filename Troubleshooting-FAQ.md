@@ -16,7 +16,7 @@
 
   * Wrong license URL selected
   * License server requires one time token --> [Add License Blocking rule](https://github.com/FoxRefire/wvg/wiki/Config-files#license-block-rules)
-  * Scheme file broken --> [Bug report](https://github.com/FoxRefire/wvg/wiki/How-to-bug-report)
+  * Scheme file broken
  
 * ### Cursor rotates forever and never ends
 
