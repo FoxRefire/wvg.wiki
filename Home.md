@@ -21,7 +21,6 @@
 * [How to add custom license scheme yourself](https://github.com/FoxRefire/wvg/wiki/How-to-add-custom-license-scheme-yourself)
 * [Config files](https://github.com/FoxRefire/wvg/wiki/Config-files)
 * [How to bug report](https://github.com/FoxRefire/wvg/wiki/How-to-bug-report)
-* [How to request custom license scheme](https://github.com/FoxRefire/wvg/wiki/How-to-request-custom-license-scheme)
 * [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution)
 * [Troubleshooting/FAQ](https://github.com/FoxRefire/wvg/wiki/Troubleshooting-FAQ)
 * [Disclaimer](https://github.com/FoxRefire/wvg/wiki/Disclaimer)
