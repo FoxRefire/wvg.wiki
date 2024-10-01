@@ -19,7 +19,7 @@
     git clone https://github.com/FoxRefire/wvg
     ```
 
-### 2. Put CDM files
+### 2. Put CDM key pair file(s)
   *Don't know how to get these files? See [How to dump CDM key pair](https://github.com/FoxRefire/wvg/wiki/How-to-dump-CDM-key-pair) for more informations.*
 
   Place the Android L3 CDM key pair files into root directory of the extension
