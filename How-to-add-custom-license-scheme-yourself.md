@@ -14,13 +14,13 @@ Check the contents of the request/response to the license server
 
 Create a python scheme file according to the reference described below.
 
-Scheme files are located in python/schemes.
+Scheme files are located in [`python/schemes`](https://github.com/FoxRefire/wvg/tree/next/python/schemes).
 
 The scheme file should only describe the part that handles the license acquisition and will eventually be concatenated and executed likes `pre.py + SCHEME.py + after.py`.
 
 **3\.**
 
-Edit `popup/main.html` to allow the added scheme file to run.
+Edit [`popup/main.html`](https://github.com/FoxRefire/wvg/blob/next/popup/main.html) to allow the added scheme file to run.
 
 **4\.**
 
@@ -47,7 +47,7 @@ See [Contribution](https://github.com/FoxRefire/wvg/wiki/Contribution) for more 
 
 [*getChallenge(getAs, \*cert)*](https://github.com/FoxRefire/wvg/blob/next/python/pre.py#L79): Gets license challenge as format specified in argument, it can also specify a service certificate optionally.
   * **PARAMS:**
-     * **loadAs:** Specifies the return type in string, accepts `"blob"`, `"b64"` or `"list"`.
+     * **getAs:** Specifies the return type in string, accepts `"blob"`, `"b64"` or `"list"`.
      * **cert(optional):** Specifies the service certificate of license server
   *  **RESPONSE:** Returns generated challenge as user specified format
 
